@@ -39,3 +39,24 @@ footer {
   font-family: 'Indie Flower', cursive;
 
 }
+
+
+
+@media (max-width: 768px){
+
+  h1{
+    font-size: 3rem;
+  }
+
+  p{
+    font-size: 1.5rem;
+  }
+
+  img{
+    width: 140px;
+  }
+
+  .dice-container{
+    gap: 20px;
+  }
+}
